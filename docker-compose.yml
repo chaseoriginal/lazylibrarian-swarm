@@ -1,6 +1,6 @@
 services:
   lazylibrarian:
-    image: lscr.io/linuxserver/lazylibrarian:latest@sha256:ad5e042ab31cb2a4ce55700bbc49f07b1d16e724b6f97033cbeae236bdf6c685
+    image: lscr.io/linuxserver/lazylibrarian:latest@sha256:e9e6526f0db3086791adfcf30c132c09083570118cec1cf9a5b26d3dd2d56db4
     container_name: lazylibrarian-swarm
     environment:
     - PUID=1000
