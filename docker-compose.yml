@@ -21,7 +21,7 @@ services:
         constraints:
         - node.role==manager
       restart_policy:
-        condition: on-failure
+        condition: any
 volumes:
   lazylibrarian-swarm_config:
     name: lazylibrarian-swarm_config
